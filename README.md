@@ -245,6 +245,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 ## Hosted Notebook Solutions
 
 - [Anaconda Enterprise](https://www.anaconda.com/enterprise/) - Multi-user collaboration and one-click deployment of models, notebooks, and dashboards.
+- [Apidly](https://apidly.com) - JupyterLab and Marimo notebook templates on GPU servers, billed per second.
 - [Azure Notebooks](https://notebooks.azure.com) - Jupyter notebooks running in the cloud on Microsoft Azure.
 - [CoCalc](https://cocalc.com) - Notebooks with 17 supported kernel types, course management, LaTeX document authoring, simultaneous document editing and integration with the SageMath computer algebra system.
 - [DataBlogs](https://www.datablogs.co/) - DataBlogs is an open-source data journalism platform that converts Jupyter notebooks into published articles on the web.

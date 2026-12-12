@@ -157,6 +157,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [Papermill](https://github.com/nteract/papermill) - Tool for parameterizing, executing, and analyzing Jupyter notebooks.
 - [Ploomber](https://github.com/ploomber/ploomber) - Run a collection of notebooks and scripts in a reproducible manner using a `pipeline.yaml` file.
 - [pynb](https://github.com/minodes/pynb) - Jupyter Notebooks as plain Python code with embedded Markdown text.
+- [Research Decision Engine](https://github.com/hengyuhang61-creator/research-decision-engine/blob/main/examples/living-manuscript/ADMISSIONS.md#update-a-jupyter-export) - Check changed results and update tagged Markdown lines in an nbconvert export.
 - [RISE](https://github.com/damianavila/RISE) - Reveal.js Jupyter/IPython Slideshow.
 - [rst2ipynb](https://github.com/nthiery/rst-to-ipynb) - Convert standalone reStructuredText files to Jupyter notebook file.
 - [Voila](https://github.com/QuantStack/voila) - Rendering of live Jupyter Notebooks with interactive widgets, allowing dashboarding based on Jupyter Notebooks.

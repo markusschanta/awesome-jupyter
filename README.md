@@ -241,6 +241,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [Quantopian Notebooks](https://www.quantopian.com/notebooks/survey) - Jupyter-based platform for financial research.
 - [vpython-jupyter](https://github.com/BruceSherwood/vpython-jupyter) - VPython 3D engine running in a Jupyter notebook.
 - [xontrib-jupyter](https://github.com/xonsh/xontrib-jupyter) - Jupyter kernel for xonsh, a Python-powered, cross-platform, Unix-gazing shell language.
+- [youtube-transcripts-dataset-notebook](https://github.com/pushkarsingh32/youtube-transcripts-dataset-notebook) - Colab notebook that turns a YouTube channel or playlist into a DataFrame of timestamped transcripts, with CSV and JSONL export.
 
 ## Hosted Notebook Solutions
 

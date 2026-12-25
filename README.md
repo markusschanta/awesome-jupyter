@@ -87,6 +87,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [nbgitpuller](https://github.com/jupyterhub/nbgitpuller) - Sync a Git repository one-way to a local path.
 - [nbgrader](https://github.com/jupyter/nbgrader) - Assigning and grading of Jupyter notebooks.
 - [nbtutor](https://github.com/lgpage/nbtutor) - Visualize Python code execution (line-by-line).
+- [Online Python Tools for Teaching Electronics](https://github.com/vim4all/Jupyter_workshop) - Workshop in Ukrainian with four notebooks on circuit simulation, signal processing and 3D design.
 
 ## Visualization
 

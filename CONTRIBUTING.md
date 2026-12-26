@@ -15,7 +15,7 @@ For some types of entries, there are additional rules:
 
 * **Hosted services:** Notebooks are the main product, not one template among many.
 * **Tutorials and articles:** They teach something about Jupyter itself. Notebooks that only use Jupyter to present another topic or API are not included.
-* **Kernels:** Individual kernels are not included. Please add them to the [list of Jupyter kernels](https://github.com/jupyter/jupyter/wiki/Jupyter-kernels) instead.
+* **Kernels:** Individual kernels are not included. The [list of Jupyter kernels](https://github.com/jupyter/jupyter/wiki/Jupyter-kernels) gives an overview.
 
 ## What gets removed
 

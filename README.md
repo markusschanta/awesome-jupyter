@@ -306,6 +306,7 @@ is the PyPI trove classifier for Jupyter projects.
 - [Lectures on scientific computing with Python](https://github.com/jrjohansson/scientific-python-lectures)
 - [List of Jupyter notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks)
 - [List of Jupyter notebooks II](https://github.com/jupyter-naas/awesome-notebooks)
+- [Online Python Tools for Teaching Electronics](https://github.com/vim4all/Jupyter_workshop) - Workshop on teaching electronics with Jupyter (in Ukrainian).
 - [pytudes](https://github.com/norvig/pytudes) - List of Jupyter Notebooks by Peter Norvig.
 - [ResGuides: research with Jupyter](https://www.gitbook.com/book/dansand/resguides-research-with-jupyter/details)
 - [Sharing Jupyter Notebooks from localhost](https://pinggy.io/blog/share_jupyter_notebook_from_localhost/) - Sharing Jupyter Notebooks from localhost.

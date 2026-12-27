@@ -7,6 +7,7 @@ Nothing is changed in the list itself. Uses only the Python standard library.
 import json
 import os
 import re
+import socket
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -54,16 +55,16 @@ def api(path, method="GET", data=None):
         return json.load(response)
 
 
-def read_entries(text):
-    """Return a list of (section, name, url), including links in descriptions."""
+def read_entries(readme):
+    """Return (section, entry name, link text, url) for all links in entries."""
     entries, section = [], None
-    for line in text.splitlines():
+    for line in readme.splitlines():
         if line.startswith("## "):
             section = line[3:].strip()
         elif line.startswith("- ") and section != "Contents":
             links = re.findall(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", line)
-            for _, url in links:
-                entries.append((section, links[0][0], url))
+            for text, url in links:
+                entries.append((section, links[0][0], text, url))
     return entries
 
 
@@ -105,13 +106,17 @@ def check_link(url):
                 return
             problem = f"page returns {error.code}"
         except Exception as error:
-            problem = str(getattr(error, "reason", "") or type(error).__name__)
+            reason = getattr(error, "reason", None)
+            problem = str(reason or type(error).__name__)
+            if attempt == 2 and getattr(reason, "errno", None) == socket.EAI_NONAME:
+                yield "Not available", "domain does not exist"
+                return
     # Many sites block automated requests, so this doesn't mean the link is dead.
     yield "Could not be checked", problem
 
 
 def check(entry):
-    section, name, url = entry
+    section, name, text, url = entry
     match = REPO_URL.match(url)
     is_repo = match and match[1] not in NOT_A_REPO
     problems = []
@@ -120,7 +125,7 @@ def check(entry):
         problems += check_repo(section, name, match[1], repo)
     if not is_repo or (match[3] or "/") != "/":
         problems += check_link(url)
-    return [(kind, section, name, url, detail) for kind, detail in problems]
+    return [(kind, section, text, url, detail) for kind, detail in problems]
 
 
 def build_report(problems, total):
@@ -147,8 +152,8 @@ def build_report(problems, total):
             lines += ["These links may still work. Please open them yourself.", ""]
         box = "- " if kind == "Could not be checked" else "- [ ] "
         lines += [
-            f"{box}[{name}]({url}) ({section}): {detail}"
-            for _, section, name, url, detail in found
+            f"{box}[{text}]({url}) ({section}): {detail}"
+            for _, section, text, url, detail in found
         ]
     return "\n".join(lines) + "\n"
 

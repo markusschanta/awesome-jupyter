@@ -129,7 +129,8 @@ def render_entry(entry, section, position, repos):
         name += f' <span class="star" role="img" aria-label="{label}" title="{label}">★</span>'
     stars = updated = ""
     if "stars" in info:
-        stars = f'{short(info["stars"])}<span class="unit"> stars</span>'
+        unit = "star" if info["stars"] == 1 else "stars"
+        stars = f'{short(info["stars"])}<span class="unit"> {unit}</span>'
     if info.get("updated"):
         day = date.fromisoformat(info["updated"])
         updated = (

@@ -19,7 +19,7 @@ For some types of entries, there are additional rules:
 
 ## What gets removed
 
-Entries are removed if the project is archived, no longer available, built into Jupyter itself or without a commit for three years. Tutorials are only removed if they are outdated. If a project has moved, the link is updated.
+Entries are removed if the project is archived, no longer available, built into Jupyter itself or without a commit for three years. Older projects can stay if they still work with current versions of Jupyter and nothing else on the list replaces them. Tutorials are only removed if they are outdated. If a project has moved, the link is updated.
 
 ## Adding to this list
 

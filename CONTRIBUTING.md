@@ -39,6 +39,7 @@ Please ensure your pull request adheres to the following guidelines:
 * The body of your commit message should contain a link to the repository.
 * Keep the project name and description to 110 characters in total, so that the entry fits on one line.
 * Describe what the project does, without advertising ("fast", "powerful", "best").
+* Please don't add a ⭐ to your entry. The maintainer chooses the highlights.
 * Say in the pull request if you are affiliated with the project.
 * Check [Awesome-ish.md](Awesome-ish.md) for projects that were suggested before but not included.
 

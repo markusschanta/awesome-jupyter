@@ -57,11 +57,11 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [euporie](https://github.com/joouha/euporie) - Terminal apps to edit, run and preview notebooks, with support for widgets, images and LaTeX.
 - [Hydrogen](https://github.com/nteract/hydrogen) - Run code inline in Atom using Jupyter kernels.
 - [jOtter](https://github.com/samox73/jotter) - Terminal notebook frontend with vim keys, inline plots and rendered LaTeX.
+- [jupyenv](https://github.com/tweag/jupyenv) - Nix-based framework for the definition of declarative and reproducible Jupyter environments.
 - [Jupyter Notebook](https://github.com/jupyter/notebook) - Main Jupyter notebook runtime.
 - [JupyterLab](https://github.com/jupyterlab/jupyterlab) - JupyterLab is the next generation user interface for Jupyter.
 - [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop) - A desktop application for JupyterLab, based on Electron.
 - [JupyterLite](https://github.com/jupyterlite/jupyterlite) - Jupyter distribution that runs entirely in the browser.
-- [JupyterWith](https://github.com/tweag/jupyterWith) - Nix-based framework for the definition of declarative and reproducible Jupyter environments.
 - [kaggle/docker-python](https://github.com/kaggle/docker-python) - Kaggle Python Docker image that includes datasets and packages.
 - [marimo](https://github.com/marimo-team/marimo) - Reactive Python notebook stored as pure Python, with conversion from Jupyter notebooks.
 - [molten-nvim](https://github.com/benlubas/molten-nvim) - Run code with Jupyter kernels in Neovim, with inline outputs and images.
@@ -85,6 +85,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 ## JupyterHub/Deployment
 
 - [docker-stacks](https://github.com/jupyter/docker-stacks) - Hierarchical stacks of ready-to-run Jupyter applications in Docker.
+- [jhub-apps](https://github.com/nebari-dev/jhub-apps) - Launch web apps such as Panel, Streamlit, Dash and Voila from JupyterHub.
 - [jupyter-server-proxy](https://github.com/jupyterhub/jupyter-server-proxy) - Run web apps such as RStudio or Shiny alongside Jupyter.
 - [JupyterHub](https://github.com/jupyterhub/jupyterhub) - Multi-user server for Jupyter.
 - [LTI Launch JupyterHub Authenticator](https://github.com/jupyterhub/ltiauthenticator) - Authentication via Edx.
@@ -95,7 +96,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 ## Collaboration/Education
 
 - [callgraph](https://github.com/osteele/callgraph) - Magic to display a function call graph.
-- [ipygame](https://github.com/Kamuyin/ipygame) - A pygame-compatible reimplementation for Jupyter notebooks.
+- [ipygame](https://github.com/moehrlii/ipygame) - A pygame-compatible reimplementation for Jupyter notebooks.
 - [IPythonBlocks](https://github.com/jiffyclub/ipythonblocks) - Practice Python with colored grids in Jupyter.
 - [jupyter-collaboration](https://github.com/jupyterlab/jupyter-collaboration) - Edit notebooks together in real time in JupyterLab.
 - [jupyterquiz](https://github.com/jmshea/jupyterquiz) - An interactive quiz generator for Jupyter notebooks and Jupyter Book.
@@ -104,10 +105,10 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 
 ## Visualization
 
-- [Altair](https://github.com/altair-viz/altair) - Declarative visualization library for Python, based on [Vega](http://vega.github.io/vega) and [Vega-Lite](https://github.com/vega/vega-lite).
+- [Altair](https://github.com/vega/altair) - Declarative visualization library for Python, based on [Vega](http://vega.github.io/vega) and [Vega-Lite](https://github.com/vega/vega-lite).
 - [anywidget](https://anywidget.dev) - A Python library that simplifies creating and publishing custom Jupyter widgets. 
 - [Bokeh](https://bokeh.pydata.org/en/latest/) - Interactive visualization library that targets modern web browsers for presentation.
-- [bqplot](https://github.com/bloomberg/bqplot) - Grammar of Graphics-based interactive plotting framework for Jupyter.
+- [bqplot](https://github.com/bqplot/bqplot) - Grammar of Graphics-based interactive plotting framework for Jupyter.
 - [dataviz](https://github.com/dataviz-rs/dataviz/tree/main/python) - Plotting library with a Rust renderer, an interactive widget and a matplotlib-style API.
 - [Evidently](https://github.com/evidentlyai/evidently) - Interactive reports to analyze machine learning models during validation or production monitoring.
 - [FlexViz](https://github.com/flex-analytics/flexviz) - Interactive cross-filter dashboards for datasets that are too large for the browser.
@@ -117,60 +118,57 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [ipydagred3](https://github.com/timkpaine/ipydagred3) - [ipywidgets](https://github.com/jupyter-widgets/ipywidgets) library for drawing directed acyclic graphs in jupyterlab using dagre-d3.  <!--lint enable double-link-->
 - [ipyleaflet](https://github.com/jupyter-widgets/ipyleaflet) - Interactive visualization library for Leaflet.js maps in Jupyter notebooks.
 - [ipympl](https://github.com/matplotlib/ipympl) - Interactive Matplotlib figures in notebooks and JupyterLab.
-- [ipytree](https://github.com/QuantStack/ipytree/) - Tree UI element for Jupyter.
+- [ipytree](https://github.com/jupyter-widgets-contrib/ipytree) - Tree UI element for Jupyter.
 - [ipyvizzu](https://github.com/vizzuhq/ipyvizzu) - Animated data storytelling tool.
 - [ipywebrtc](https://github.com/maartenbreddels/ipywebrtc) - Video/Audio streaming in Jupyter. <!--lint disable double-link-->
 - [ipywidgets](https://github.com/jupyter-widgets/ipywidgets) - UI widgets for Jupyter.  <!--lint enable double-link-->
-- [itk-jupyter-widgets](https://github.com/InsightSoftwareConsortium/itk-jupyter-widgets) - Interactive widgets to visualize images in 2D and 3D.
+- [itkwidgets](https://github.com/InsightSoftwareConsortium/itkwidgets) - Interactive widgets to visualize images in 2D and 3D.
 - [K3D-jupyter](https://github.com/K3D-tools/K3D-jupyter) - WebGL 3D plotting: meshes, isosurfaces, volumes, voxels and point clouds from NumPy arrays.
 - [mpld3](http://mpld3.github.io) - Combining Matplotlib and D3js for interactive data visualizations.
-- [Perspective](https://github.com/finos/perspective) - Data visualization and analytics component, especially for large/streaming datasets.
-- [pyecharts](https://github.com/pyecharts/pyecharts) - Python interface for the [ECharts](https://github.com/apache/incubator-echarts) visualization library.
+- [Perspective](https://github.com/perspective-dev/perspective) - Data visualization and analytics component, especially for large/streaming datasets.
+- [pyecharts](https://github.com/pyecharts/pyecharts) - Python interface for the [ECharts](https://github.com/apache/echarts) visualization library.
 - [PyGWalker](https://github.com/Kanaries/pygwalker) - Explore DataFrames in a drag-and-drop interface, similar to Tableau.
-- [pythreejs](https://github.com/jovyan/pythreejs) - Python / ThreeJS bridge utilizing the Jupyter widget infrastructure.
+- [pythreejs](https://github.com/jupyter-widgets/pythreejs) - Python / ThreeJS bridge utilizing the Jupyter widget infrastructure.
 - [torchvista](https://github.com/sachinhosmani/torchvista) - Interactive tool to visualize the forward pass of PyTorch models as a graph in notebooks.
 - [tqdm](https://github.com/tqdm/tqdm) - Fast, extensible progress bar for loops and iterables.
-- [tributary](https://github.com/timkpaine/tributary) - Python data streams with Jupyter support.
-- [xleaflet](https://github.com/QuantStack/xleaflet) - C++ Backend for ipyleaflet.
-- [xwidgets](https://github.com/QuantStack/xwidgets) - C++ Backend for ipywidgets.
+- [tributary](https://github.com/1kbgz/tributary) - Python data streams with Jupyter support.
+- [xleaflet](https://github.com/jupyter-xeus/xleaflet) - C++ Backend for ipyleaflet.
+- [xwidgets](https://github.com/jupyter-xeus/xwidgets) - C++ Backend for ipywidgets.
 
 ## Tables
 
 - [buckaroo](https://github.com/buckaroo-data/buckaroo) - GUI Data Wrangling tool for Jupyter and pandas.
 - [D-Tale](https://github.com/man-group/dtale) - View, filter and analyze pandas DataFrames in an interactive grid.
 - [ipyaggrid](https://github.com/widgetti/ipyaggrid) -  The power of ag-Grid in Jupyter.
-- [ipydatagrid](https://github.com/bloomberg/ipydatagrid) - Fast datagrid widget for Jupyter.
-- [ipyregulartable](https://github.com/jpmorganchase/ipyregulartable) - High performance, editable, stylable datagrids in Jupyter.
-- [ipysheet](https://github.com/QuantStack/ipysheet/) - Interactive spreadsheets in Jupyter.
+- [ipydatagrid](https://github.com/jupyter-widgets/ipydatagrid) - Fast datagrid widget for Jupyter.
+- [ipyregulartable](https://github.com/finos/ipyregulartable) - High performance, editable, stylable datagrids in Jupyter.
+- [ipysheet](https://github.com/jupyter-widgets-contrib/ipysheet) - Interactive spreadsheets in Jupyter.
 - [ITables](https://github.com/mwouts/itables) - Pandas and Polars DataFrames rendered as interactive [datatables-net](https://datatables.net/) tables.
 
 ## Rendering/Publishing/Conversion
 
 - [Binder](http://mybinder.org) - Turn a GitHub repo into a collection of interactive notebooks.
-- [ContainDS Dashboards](https://github.com/ideonate/cdsdashboards) - JupyterHub extension to host authenticated scripts or notebooks in any framework (Voilà, Streamlit, Plotly Dash etc).
+- [fastship](https://github.com/AnswerDotAI/fastship) - Develop, test, document and release Python packages from notebooks (successor of nbdev).
 - [ipynbtopdf](https://ipynbtopdf.xyz/) - Browser-only Jupyter notebook to PDF converter; no upload or LaTeX toolchain.
-- [Jupyter Book](https://github.com/executablebooks/jupyter-book) - Build publication-quality books and documents from computational material.
-- [jupyterlab_nbconvert_nocode](https://github.com/timkpaine/jupyterlab_nbconvert_nocode) - NBConvert exporters for PDF/HTML export without code cells.
-- [Jupytext](https://github.com/mwouts/jupytext) - Convert and synchronize notebooks with text formats (e.g. Python or Markdown files) that work well under version control.
+- [Jupyter Book](https://github.com/jupyter-book/jupyter-book) - Build publication-quality books and documents from computational material.
+- [jupyterlab_nbconvert_nocode](https://github.com/timkpaine/jupyterlab-nbconvert-nocode) - NBConvert exporters for PDF/HTML export without code cells.
+- [Jupytext](https://github.com/jupytext/jupytext) - Convert and synchronize notebooks with text formats (e.g. Python or Markdown files) that work well under version control.
 - [Kapitsa](https://github.com/gitjeff05/kapitsa) - CLI to search local Jupyter notebooks.
 - [Mercury](https://github.com/mljar/mercury) - Convert notebooks into web applications.
 - [mkdocs-jupyter](https://github.com/danielfrg/mkdocs-jupyter) - Use notebooks as pages in MkDocs sites.
 - [nbconvert](https://nbconvert.readthedocs.io) - Convert notebooks to other formats.
-- [nbdev](https://github.com/fastai/nbdev) - Develop, package and distribute Python packages to PyPI using Jupyter as a [Literate Programing](https://en.wikipedia.org/wiki/Literate_programming) environment.
-- [nbinteract](https://www.nbinteract.com) - Create interactive webpages from Jupyter notebooks.
 - [Nikola](https://getnikola.com) - Static Site Generator that converts notebooks into websites.
 - [Notebook Lens](https://plugins.jetbrains.com/plugin/33811-notebook-lens-jupyter-ipynb-viewer) - View .ipynb notebooks with outputs inside JetBrains IDEs without running a kernel.
 - [Quarto](https://github.com/quarto-dev/quarto-cli) - Publish notebooks as articles, websites, books and slides.
 - [RISE](https://github.com/jupyterlab-contrib/rise) - Reveal.js Jupyter/IPython Slideshow.
-- [sphinxcontrib-jupyter](https://github.com/QuantEcon/sphinxcontrib-jupyter) - Sphinx extension for generating Jupyter notebooks.
+- [sphinx-tojupyter](https://github.com/QuantEcon/sphinx-tojupyter) - Sphinx extension for generating Jupyter notebooks.
 
 ## Workflows/Automation
 
 - [elyra](https://github.com/elyra-ai/elyra) - A visual editor for creating and running notebook (or Python script) pipelines locally or remotely.
-- [Guild AI](https://my.guild.ai/docs/jupyter-notebook-experiments/) - Execute notebooks as experiments to capture and compare results over time.
+- [Guild AI](https://guildai.org/docs/jupyter-notebook-experiments/) - Execute notebooks as experiments to capture and compare results over time.
 - [jupyter-scheduler](https://github.com/jupyter-server/jupyter-scheduler) - Run notebooks as one-off or recurring jobs from JupyterLab.
 - [Papermill](https://github.com/nteract/papermill) - Tool for parameterizing, executing, and analyzing Jupyter notebooks.
-- [Ploomber](https://github.com/ploomber/ploomber) - Run a collection of notebooks and scripts in a reproducible manner using a `pipeline.yaml` file.
 
 ## Version Control
 
@@ -184,7 +182,6 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 
 - [amphi-etl](https://github.com/amphi-ai/amphi-etl) - Low-code ETL extension for Jupyterlab.
 - [devscholar](https://github.com/pallaprolus/devscholar-jupyter) - Hover metadata, PDF preview and BibTeX export for paper references (arXiv, DOI) in notebook cells.
-- [genv](https://github.com/run-ai/jupyterlab_genv) - Extension for managing GPU environments in JupyterLab.
 - [jupyter-fs](https://github.com/jpmorganchase/jupyter-fs) - A filesystem-like content manager for multiple backends in Jupyter. <!--lint disable double-link-->
 - [jupyter-panel-proxy](https://github.com/holoviz/jupyter-panel-proxy) - Automatically serve notebooks as [Panel](https://panel.holoviz.org) data apps at the `/panel` endpoint of your Jupyter server. <!--lint enable double-link-->
 - [jupyter-resource-usage](https://github.com/jupyter-server/jupyter-resource-usage) - Extension to display system metrics.
@@ -192,26 +189,26 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [jupyterlab-executor](https://github.com/gavincyi/jupyterlab-executor) - Extension to execute scripts from the Jupyterlab file browser.
 - [jupyterlab-notifications](https://github.com/mwakaba2/jupyterlab-notifications) - Customizable notebook cell completion browser notifications for JupyterLab.
 - [jupyterlab-tensorboard-pro](https://github.com/HFAiLab/jupyterlab_tensorboard_pro) - TensorBoard support for JupyterLab.
-- [jupyterlab_autoversion](https://github.com/timkpaine/jupyterlab_autoversion) - Automatically version notebooks in JupyterLab.
-- [jupyterlab_commands](https://github.com/timkpaine/jupyterlab_commands) - Add arbitrary python commands to the JupyterLab command palette.
-- [jupyterlab_email](https://github.com/timkpaine/jupyterlab_email) - Email notebooks and their content from within JupyterLab.
-- [jupyterlab_iframe](https://github.com/timkpaine/jupyterlab_iframe) - View HTML as an embedded iframe in JupyterLab.
+- [jupyterlab_autoversion](https://github.com/timkpaine/jupyterlab-autoversion) - Automatically version notebooks in JupyterLab.
+- [jupyterlab_commands](https://github.com/timkpaine/jupyterlab-commands) - Add arbitrary python commands to the JupyterLab command palette.
+- [jupyterlab_email](https://github.com/timkpaine/jupyterlab-email) - Email notebooks and their content from within JupyterLab.
+- [jupyterlab_iframe](https://github.com/timkpaine/jupyterlab-iframe) - View HTML as an embedded iframe in JupyterLab.
 - [jupyterlab_miami_nights](https://github.com/timkpaine/jupyterlab_miami_nights) - Combination of VS Code's SynthWave '84 and JupyterLab's Neon Night themes.
-- [jupyterlab_templates](https://github.com/jpmorganchase/jupyterlab_templates) - Notebook templates in JupyterLab.
+- [jupyterlab_templates](https://github.com/finos/jupyterlab_templates) - Notebook templates in JupyterLab.
 - [latex](https://github.com/jupyterlab/jupyterlab-latex) - Extension for live editing of LaTeX documents.
 - [lineapy](https://github.com/LineaLabs/lineapy) - Extension for transforming messy Jupyter notebooks to production-ready pipelines with two lines of code.
 - [lsp](https://github.com/jupyter-lsp/jupyterlab-lsp) - IDE-like features (code navigation, hover suggestions, linters, diagnostics, kernel-less autocompletion etc.)
 - [qrcode-barcode-scanner](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/jupyterlab) - Read QR codes and barcodes from images in the JupyterLab file browser.
-- [quickopen](https://github.com/parente/jupyterlab-quickopen) - Quickly open a file in JupyterLab by typing part of its name.
+- [quickopen](https://github.com/jupyterlab-contrib/jupyterlab-quickopen) - Quickly open a file in JupyterLab by typing part of its name.
 - [sidecar](https://github.com/jupyter-widgets/jupyterlab-sidecar) - A sidecar output widget for JupyterLab.
 - [theme-darcula](https://github.com/telamonian/theme-darcula) - A handsome Darcula theme for Jupyterlab.
 - [topbar](https://github.com/jtpio/jupyterlab-topbar) - Top Bar extension for JupyterLab.
-- [variableinspector](https://github.com/lckr/jupyterlab-variableInspector) - Variable inspector extension that shows variables and their values.
+- [variableinspector](https://github.com/jupyterlab-contrib/jupyterlab-variableInspector) - Variable inspector extension that shows variables and their values.
 - [vim](https://github.com/jupyterlab-contrib/jupyterlab-vim) - Vim notebook cell bindings.
 
 ## Testing/Code Quality
 
-- [code_formatter](https://github.com/ryantam626/jupyterlab_code_formatter) - A universal code formatter.
+- [code_formatter](https://github.com/jupyterlab-contrib/jupyterlab_code_formatter) - A universal code formatter.
 - [ipytest](https://github.com/chmp/ipytest) - Test runner for running unit tests from within a notebook.
 - [Jupyter Notebook Validator Operator](https://github.com/tosin2013/jupyter-notebook-validator-operator) - Kubernetes operator for validation against golden baselines and model endpoints.
 - [nbcelltests](https://github.com/jpmorganchase/nbcelltests) - Cell-by-cell testing for notebooks in Jupyter.
@@ -236,7 +233,6 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 
 - [Anaconda Enterprise](https://www.anaconda.com/enterprise/) - Multi-user collaboration and one-click deployment of models, notebooks, and dashboards.
 - [CoCalc](https://cocalc.com) - Notebooks with 17 supported kernel types, course management, LaTeX document authoring, simultaneous document editing and integration with the SageMath computer algebra system.
-- [DataBlogs](https://www.datablogs.co/) - DataBlogs is an open-source data journalism platform that converts Jupyter notebooks into published articles on the web.
 - [DataCamp DataLab](https://www.datacamp.com/datalab) - Jupyter-backed data science notebooks with built-in collaboration and publishing functionality.
 - [Datalore](https://www.jetbrains.com/datalore) - Jupyter-compatible data science and analytics notebook solution for team collaboration by JetBrains.
 - [Deepnote](https://www.deepnote.com) - Jupyter-compatible data science notebook with real-time collaboration, versioning and easy deployment.
@@ -247,7 +243,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [Kyso](https://kyso.io) - Data science platform to publish and share Jupyter notebooks as data blogs and web applications.  <!--lint enable double-link-->
 - [Mineo.app](https://mineo.app) - Data Ops platform with Jupyter-compatible notebooks, no code blocks, and support for creating dashboards.
 - [Naas](https://naas.ai) - JupyterLab environment with magic scheduling/notification functionality and assets/dependency/secrets management.
-- [Paperspace Gradient](https://gradient.run/) - A Jupyter-backed data science IDE with accelerated hardware (GPUs) and MLOps functionality.
+- [Paperspace Notebooks](https://docs.digitalocean.com/products/paperspace/notebooks/) - A Jupyter-backed data science IDE with accelerated hardware (GPUs) and MLOps functionality.
 - [PAWS](https://wikitech.wikimedia.org/wiki/PAWS) - Jupyter notebook deployment customized for interacting with Wikimedia wikis.
 - [Pinggy](https://pinggy.io) - Create a tunnel to your Jupyter instance even if it is behind a firewall or NAT.
 - [qBraid Lab](https://docs.qbraid.com/en/latest/lab/getting_started.html) - JupyterLab deployment providing curated software tools and integrations for quantum computing.
@@ -264,9 +260,9 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 ## Community Resources
 
 - Conference Talks - [PyVideo.org](http://pyvideo.org/search.html?q=jupyter), [JupyterCon](https://www.youtube.com/playlist?list=PL055Epbe6d5aP6Ru42r7hk68GTSaclYgi)
+- Discourse - [Jupyter Discourse Forum](https://discourse.jupyter.org/)
 - GitHub - Search: [Jupyter](https://github.com/search?type=Repositories&q=jupyter)
 - GitHub - Topics: [Jupyter](https://github.com/topics/jupyter), [jupyter-kernels](https://github.com/topics/jupyter-kernels), [jupyter-notebook](https://github.com/topics/jupyter-notebook), [jupyterhub](https://github.com/topics/jupyterhub), [jupyterlab](https://github.com/topics/jupyterlab), [jupyterlab-extension](https://github.com/topics/jupyterlab-extension)
-- Gitter - [Jupyter Gitter Chatroom](https://gitter.im/jupyter/jupyter)
 - [jupyter-map](https://elc.github.io/jupyter-map/) - Map of university institutions that use Jupyter.
 - [kandi Kits Topic](https://kandi.openweaver.com/explore/jupyter) - Discover popular Jupyter libraries, top authors, trending project kits, discussions, tutorials & learning resources.  <!--lint disable double-link-->
 - Mailing Lists - [Jupyter General Mailing List](https://groups.google.com/forum/#!forum/jupyter), [Jupyter in Education Mailing List](https://groups.google.com/forum/#!forum/jupyter-education) <!--lint enable double-link-->
@@ -274,6 +270,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 is the PyPI trove classifier for Jupyter projects.
 - Reddit - Subreddits: [r/IPython](https://www.reddit.com/r/IPython/), [r/Jupyter/](https://www.reddit.com/r/Jupyter/)
 - Stack Overflow - Tags: [Jupyter](https://stackoverflow.com/questions/tagged/jupyter), [jupyter-notebook](https://stackoverflow.com/questions/tagged/jupyter-notebook)
+- Zulip - [Jupyter Zulip Chat](https://jupyter.zulipchat.com)
 
 
 ## Articles/Guides/Tutorials
@@ -282,7 +279,7 @@ is the PyPI trove classifier for Jupyter projects.
 - [Exploratory computing with Python](http://mbakker7.github.io/exploratory_computing_with_python/) - Collection of notebooks covering scientific computing.
 - [How to Grow Neat Software Architecture out of Jupyter Notebooks](https://github.com/guillaume-chevalier/How-to-Grow-Neat-Software-Architecture-out-of-Jupyter-Notebooks) - Article and [video](https://www.youtube.com/watch?v=K4QN27IKr0g) about growing a neat software architecture from notebooks.
 - [Install and run a Jupyter notebook in a Google Cloud Dataproc cluster](https://cloud.google.com/dataproc/docs/tutorials/jupyter-notebook)
-- [Interactive Web Plotting with Bokeh](https://github.com/bokeh/bokeh-notebooks)
+- [Interactive Web Plotting with Bokeh](https://github.com/bokeh/tutorial)
 - [Jupyter Notebook Extensions](http://jupyter-contrib-nbextensions.readthedocs.io)
 - [Jupyter Notebook Themes](https://github.com/dunovank/jupyter-themes)
 - [Jupyter tips, tricks and shortcuts](https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/)

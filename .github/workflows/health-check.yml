@@ -1,0 +1,24 @@
+name: Health check
+
+on:
+  schedule:
+    - cron: "23 5 1 * *" # monthly, on the 1st
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  health_check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check all entries and report problems in an issue
+        run: python3 .github/scripts/health_check.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

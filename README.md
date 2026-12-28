@@ -295,6 +295,7 @@ is the PyPI trove classifier for Jupyter projects.
 - [pytudes](https://github.com/norvig/pytudes) - List of Jupyter Notebooks by Peter Norvig.
 - [ResGuides: research with Jupyter](https://www.gitbook.com/book/dansand/resguides-research-with-jupyter/details)
 - [Sharing Jupyter Notebooks from localhost](https://pinggy.io/blog/share_jupyter_notebook_from_localhost/) - Sharing Jupyter Notebooks from localhost.
+- [Stale notebook results](https://github.com/timkeeeeeen/jupyter-stale-results) - Reproduce a stale output, then restart the kernel and rerun the notebook.
 
 ## Contributing
 

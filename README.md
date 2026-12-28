@@ -153,6 +153,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 
 - [Binder](http://mybinder.org) - Turn a GitHub repo into a collection of interactive notebooks.
 - [fastship](https://github.com/AnswerDotAI/fastship) - Develop, test, document and release Python packages from notebooks (successor of nbdev).
+- [Fullbleed](https://github.com/fullbleed-engine/fullbleed-node/tree/main/examples/notebook) - Export selected notebook cells to PDF in the browser or Node.js, with shareable print links.
 - [ipynbtopdf](https://ipynbtopdf.xyz/) - Browser-only Jupyter notebook to PDF converter; no upload or LaTeX toolchain.
 - [Jupyter Book](https://github.com/jupyter-book/jupyter-book) ⭐ - Build publication-quality books and documents from computational material.
 - [jupyterlab_nbconvert_nocode](https://github.com/timkpaine/jupyterlab-nbconvert-nocode) - NBConvert exporters for PDF/HTML export without code cells.

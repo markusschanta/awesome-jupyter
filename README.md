@@ -2,6 +2,8 @@
 
 A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and resources. Jupyter is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations and narrative text.
 
+🔎 [Browse the list as a website](https://markusschanta.github.io/awesome-jupyter/) to search it and sort by stars or last commit.
+
 <div align="center" style="border-bottom: 0px;">
 	<br>
 	<img width="400" src="assets/logo.png" alt="Jupyter logo">

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Jupyter: a curated list of Jupyter projects</title>
+<meta name="description" content="{{COUNT}} hand-picked Jupyter projects, extensions and resources. Search them, or sort by GitHub stars and last commit.">
+<meta property="og:title" content="Awesome Jupyter">
+<meta property="og:description" content="{{COUNT}} hand-picked Jupyter projects, extensions and resources.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://markusschanta.github.io/awesome-jupyter/">
+<link rel="canonical" href="https://markusschanta.github.io/awesome-jupyter/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l4.3 9.3 10.2 1.1-7.6 6.9 2.1 10-9-5.1-9 5.1 2.1-10L1.5 12.4l10.2-1.1z' fill='%23f37726'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: "Atkinson Next"; font-weight: 200 800; font-display: swap; src: url(data:font/woff2;base64,{{FONT}}) format("woff2"); }
+
+:root {
+  color-scheme: light dark;
+  --page: #ffffff;
+  --field: #f6f7f9;
+  --line: #d5d8de;
+  --ink: #1f2430;
+  --quiet: #5a6172;
+  --accent: #303f9f;
+  --star: #e0620d;
+  --tint: #fff4e8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #1b1d23;
+    --field: #262930;
+    --line: #3d414b;
+    --ink: #e6e8ed;
+    --quiet: #a4abba;
+    --accent: #9fadff;
+    --star: #ff9046;
+    --tint: #33291f;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 9rem; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.5 "Atkinson Next", system-ui, sans-serif; }
+a { color: var(--accent); text-underline-offset: .15em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+code { font-family: ui-monospace, monospace; font-size: .95em; }
+[hidden] { display: none !important; }
+
+.page { max-width: 80rem; margin: 0 auto; padding: 0 1.5rem; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; column-gap: 2.5rem; }
+.split > * { grid-row: 1; }
+.split > :first-child { grid-column: 2; }
+.split > :last-child { grid-column: 1; }
+header { padding: 3rem 0 .75rem; }
+h1 { margin: 0; font-size: clamp(2.25rem, 5vw, 3.25rem); line-height: 1.05; font-weight: 800; letter-spacing: -.025em; }
+header p { margin: .75rem 0 0; max-width: 68ch; font-size: 1.125rem; }
+
+nav details { position: sticky; top: 8.5rem; max-height: calc(100vh - 8.5rem); overflow-y: auto; padding: 1.5rem 0; }
+nav summary { display: none; }
+nav ul { list-style: none; margin: 0; padding: 0; font-size: .9375rem; box-shadow: inset 1px 0 var(--line); }
+nav li { display: flex; justify-content: space-between; gap: .5rem; padding: .22rem 0 .22rem .8rem; border-left: 4px solid transparent; }
+nav li.current { border-color: var(--accent); font-weight: 700; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+nav li span { color: var(--quiet); font-variant-numeric: tabular-nums; }
+main { min-width: 0; }
+
+.toolbar { position: sticky; top: 0; z-index: 1; background: var(--page); padding-top: 1rem; border-bottom: 1px solid var(--line); box-shadow: -.75rem 0 var(--page), .75rem 0 var(--page); }
+.search { display: flex; align-items: center; gap: 1.5rem; }
+/* Replaces the large title once that has scrolled out of view. */
+.title { color: var(--ink); font-size: 1.375rem; font-weight: 800; letter-spacing: -.02em; text-decoration: none; white-space: nowrap; }
+.search input[type=search] {
+  flex: 1; min-width: 0; padding: .7rem 1rem; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--field); color: var(--ink); font: inherit; font-size: 1.0625rem;
+}
+.search input[type=search]::placeholder { color: var(--quiet); opacity: 1; }
+.search input[type=search]:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.info { align-items: center; padding: 1.25rem 0 .75rem; font-size: .9375rem; }
+.controls { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.filter { display: flex; gap: .5rem; }
+.filter button { padding: .4rem .9rem; border: 1px solid var(--line); border-radius: 6px; background: none; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.filter button:hover { border-color: var(--accent); }
+.filter button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--page); }
+.star { color: var(--star); }
+.filter button[aria-pressed=true] .star { color: inherit; }
+.sort { display: grid; grid-template-columns: auto 4.5rem 5.5rem; column-gap: .75rem; text-align: right; }
+#status { color: var(--quiet); }
+
+.sort button { all: unset; cursor: pointer; color: var(--quiet); white-space: nowrap; }
+.sort button:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .15em; }
+.sort button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sort button[aria-pressed=true] { color: var(--ink); font-weight: 700; }
+
+.sponsor { margin: 1.25rem 0 0; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: 2px; }
+h2 { margin: 2.5rem 0 .5rem; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
+#sections section.first h2 { margin-top: 1.4rem; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: grid; grid-template-columns: 14rem minmax(0, 1fr) 4.5rem 5.5rem; column-gap: .75rem; padding: .5rem 0; border-top: 1px solid var(--line); }
+/* Highlights have a tinted row that reaches slightly beyond the text. */
+.rows li[data-pick] { background: var(--tint); box-shadow: -.75rem 0 var(--tint), .75rem 0 var(--tint); }
+.name { font-weight: 700; overflow-wrap: anywhere; }
+.name a { text-decoration: none; }
+.name a:hover { text-decoration: underline; }
+.text .where { display: block; color: var(--quiet); font-size: .9375rem; }
+.stars, .updated { color: var(--quiet); text-align: right; font-size: .9375rem; line-height: 1.6; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.unit { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#flat > :first-child { border-top: 0; }
+.empty { padding: 1.5rem 0; }
+
+footer { margin-top: 4rem; padding: 1.5rem 0 4rem; border-top: 1px solid var(--line); font-size: .9375rem; }
+footer p { margin: 0 0 .75rem; max-width: 72ch; }
+footer h2 { font-size: 1.0625rem; margin: 1.75rem 0 .35rem; }
+
+@media (max-width: 66rem) {
+  .page { padding: 0 1rem; }
+  html { scroll-padding-top: 15.5rem; }
+  .split { display: block; }
+  header { padding-top: 2rem; }
+  .search { flex-wrap: wrap; gap: .6rem 1.25rem; }
+  .title { flex-basis: 100%; font-size: 1.25rem; line-height: 1.5rem; }
+  /* The extra line must not push the list down. */
+  .toolbar:has(.title:not([hidden])) { margin-bottom: -2.1rem; }
+  .search input[type=search] { flex-basis: 100%; }
+  nav details { position: static; max-height: none; padding: 1rem 0 0; }
+  nav ul { margin-top: .5rem; }
+  nav summary { display: list-item; cursor: pointer; font-weight: 700; }
+  nav li { padding-block: .45rem; }
+  h2 { font-size: 1.375rem; }
+  .info { padding-top: 1rem; }
+  .controls { flex-wrap: wrap; gap: .6rem; }
+  #status { display: block; padding-bottom: .5rem; }
+  .sort { display: flex; gap: 1.25rem; }
+  .rows li { grid-template-columns: auto 1fr; column-gap: .5rem; padding: .75rem 0; }
+  .name, .text { grid-column: 1 / -1; }
+  .stars { grid-column: 1; }
+  .updated { grid-column: 2; text-align: left; }
+  .stars:empty, .updated:empty { display: none; }
+  .updated { padding-left: .75rem; }
+  .unit { position: static; clip-path: none; }
+}
+</style>
+</head>
+<body id="top">
+<div class="page">
+<header>
+  <h1>Awesome Jupyter</h1>
+  <p>Hand-picked projects, extensions and resources for working with Jupyter notebooks.</p>
+</header>
+
+<div class="toolbar" hidden>
+  <form class="search" role="search">
+    <a class="title" href="#top" hidden>Awesome Jupyter</a>
+    <input type="search" id="query" aria-label="Search the list" placeholder="Search, for example git or maps" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="split info">
+    <span id="status" role="status">{{COUNT}} entries in {{CATEGORIES}} categories</span>
+    <div class="controls">
+      <div class="filter" role="group" aria-label="Show">
+        <button type="button" data-picks="" aria-pressed="true">All</button>
+        <button type="button" data-picks="1" aria-pressed="false" title="Chosen by the maintainer, not sponsored"><span class="star" aria-hidden="true">★</span> Good places to start</button>
+      </div>
+      <div class="sort" role="group" aria-label="Sort by">
+        <button type="button" data-sort="list" aria-pressed="true">By category</button>
+        <button type="button" data-sort="stars" aria-pressed="false">Stars</button>
+        <button type="button" data-sort="updated" aria-pressed="false">Last commit</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="split">
+<nav aria-label="Categories">
+  <details open>
+    <summary>Categories</summary>
+    <ul>
+{{NAVIGATION}}
+    </ul>
+  </details>
+</nav>
+
+<main>
+  {{SPONSOR}}
+  <ul class="rows" id="flat" aria-label="Sorted entries" hidden></ul>
+  <p class="empty" id="empty" hidden>Nothing on the list matches. Try a shorter word, or <a href="https://github.com/markusschanta/awesome-jupyter/blob/master/CONTRIBUTING.md">suggest a project</a>.</p>
+  <div id="sections">
+{{CONTENT}}
+  </div>
+</main>
+</div>
+
+<footer>
+  <p><span class="star">★</span> marks projects that are a good place to start. The choice is personal and not sponsored.</p>
+  <p>Missing something? <a href="https://github.com/markusschanta/awesome-jupyter/blob/master/CONTRIBUTING.md">Suggest a project</a> on <a href="https://github.com/markusschanta/awesome-jupyter">GitHub</a>. If your company would like to support the list, <a href="mailto:markus@schanta.at?subject=Sponsoring%20Awesome%20Jupyter">become its sponsor</a>.</p>
+  <p>List and data as of {{DATE}}. The list is available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. This is a community project and not affiliated with Project Jupyter.</p>
+  <h2 id="privacy">Privacy</h2>
+  <p>This page sets no cookies, uses no tracking and loads nothing from other websites. It is hosted by GitHub, which processes your IP address to deliver the page and keep it secure. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+</footer>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const form = document.querySelector(".search");
+  const query = $("query"), flat = $("flat"), sections = $("sections");
+  const buttons = [...document.querySelectorAll("[data-sort]")];
+  const blocks = [...sections.querySelectorAll("section")];
+  const rows = [...sections.querySelectorAll("li")];
+  const home = new Map(rows.map((row) => [row, row.parentNode]));
+  const texts = new Map(rows.map((row) => [row, [row.querySelector(".name"), row.querySelector(".text")]
+    .map((part) => part.textContent).concat(row.dataset.section).join(" ").toLowerCase()]));
+  const filters = [...document.querySelectorAll("[data-picks]")];
+  let sort = "list", picks = false;
+
+  for (const row of rows) {
+    const where = document.createElement("span");
+    where.className = "where";
+    where.textContent = row.dataset.section;
+    where.hidden = true;
+    row.querySelector(".text").append(where);
+  }
+
+  function update() {
+    const words = query.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const found = rows.filter((row) => {
+      const match = (!picks || "pick" in row.dataset) && words.every((word) => texts.get(row).includes(word));
+      row.hidden = !match;
+      return match;
+    });
+    const inList = sort === "list";
+    const order = {
+      list: (a, b) => a.dataset.i - b.dataset.i,
+      stars: (a, b) => b.dataset.stars - a.dataset.stars || a.dataset.i - b.dataset.i,
+      updated: (a, b) => b.dataset.updated.localeCompare(a.dataset.updated) || a.dataset.i - b.dataset.i,
+    }[sort];
+    for (const row of [...rows].sort(order)) {
+      (inList ? home.get(row) : flat).append(row);
+      row.querySelector(".where").hidden = inList;
+    }
+    for (const block of blocks) block.hidden = !block.querySelector("li:not([hidden])");
+    const first = blocks.find((block) => !block.hidden);
+    for (const block of blocks) block.classList.toggle("first", block === first);
+    const categories = new Set(found.map((row) => row.dataset.section)).size;
+    flat.hidden = inList;
+    sections.hidden = !inList;
+    $("empty").hidden = found.length > 0;
+    $("status").textContent = `${found.length} ${found.length === 1 ? "entry" : "entries"} in ${categories} ${categories === 1 ? "category" : "categories"}`;
+    for (const button of buttons) button.setAttribute("aria-pressed", button.dataset.sort === sort);
+    for (const button of filters) button.setAttribute("aria-pressed", Boolean(button.dataset.picks) === picks);
+
+    const state = new URLSearchParams();
+    if (query.value.trim()) state.set("q", query.value.trim());
+    if (picks) state.set("picks", "1");
+    if (!inList) state.set("sort", sort);
+    try { history.replaceState(null, "", (state.size ? `?${state}` : location.pathname) + location.hash); } catch {}
+    mark();
+  }
+
+  // Mark the category at the top of the visible list.
+  const toolbar = document.querySelector(".toolbar"), panel = document.querySelector("nav details");
+  const items = new Map([...document.querySelectorAll("nav li")].map((item) => [item.firstElementChild.hash.slice(1), item]));
+  let current;
+  function mark() {
+    document.querySelector(".title").hidden = document.querySelector("h1").getBoundingClientRect().bottom > 0;
+    const line = toolbar.getBoundingClientRect().bottom + 48;
+    const visible = sort === "list" ? blocks.filter((block) => !block.hidden) : [];
+    const block = visible.filter((block) => block.getBoundingClientRect().top <= line).pop() || visible[0];
+    const item = block && items.get(block.id);
+    if (item === current) return;
+    if (current) { current.classList.remove("current"); current.firstElementChild.removeAttribute("aria-current"); }
+    current = item;
+    if (!item) return;
+    item.classList.add("current");
+    item.firstElementChild.setAttribute("aria-current", "true");
+    const box = panel.getBoundingClientRect(), place = item.getBoundingClientRect();
+    if (place.bottom > box.bottom) panel.scrollTop += place.bottom - box.bottom + 24;
+    if (place.top < box.top) panel.scrollTop -= box.top - place.top + 24;
+  }
+  addEventListener("scroll", mark, { passive: true });
+  addEventListener("resize", mark);
+
+  function reset() { query.value = ""; picks = false; sort = "list"; update(); }
+
+  const start = new URLSearchParams(location.search);
+  query.value = start.get("q") || "";
+  picks = start.has("picks");
+  if (["stars", "updated"].includes(start.get("sort"))) sort = start.get("sort");
+
+  query.addEventListener("input", update);
+  for (const button of filters) button.addEventListener("click", () => { picks = Boolean(button.dataset.picks); update(); });
+  form.addEventListener("submit", (event) => { event.preventDefault(); query.blur(); });
+  for (const button of buttons) button.addEventListener("click", () => { sort = button.dataset.sort; update(); });
+  // A category may be filtered out, so its link shows the full list again.
+  document.querySelector("nav ul").addEventListener("click", (event) => { if (event.target.closest("a")) reset(); });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "/" && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) { event.preventDefault(); query.focus(); }
+  });
+  if (matchMedia("(max-width: 66rem)").matches) document.querySelector("nav details").open = false;
+  document.querySelector(".toolbar").hidden = false;
+  update();
+  if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+})();
+</script>
+</body>
+</html>

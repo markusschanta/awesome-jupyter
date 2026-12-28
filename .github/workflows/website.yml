@@ -1,0 +1,42 @@
+name: Website
+
+on:
+  push:
+    branches: [ master ]
+    paths: [ README.md, "site/**", .github/workflows/website.yml ]
+  schedule:
+    - cron: "41 4 * * 1" # weekly, to update stars and dates
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: website
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build the page from the README
+        run: python3 site/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Publish the page
+        id: deployment
+        uses: actions/deploy-pages@v5

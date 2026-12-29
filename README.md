@@ -74,6 +74,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [Panel](https://github.com/holoviz/panel) - Notebooks as static files or interactive and standalone server-/client-side (via pyodide) apps.
 - [PaneLite](https://panelite.holoviz.org) - A distribution of [JupyterLite](https://jupyterlite.readthedocs.io/en/latest/) that works with [Panel](https://panel.holoviz.org) and the [HoloViz](https://holoviz.org) ecosystem. <!--lint enable double-link-->
 - [Positron](https://github.com/posit-dev/positron) - Data science editor for Python and R with its own notebook editor.
+- [Scribbler](https://scribbler.live/javascript-notebook.html) - JavaScript notebook that runs in the browser, no server or install.
 - [Solara](https://github.com/widgetti/solara) - React-style framework for web apps based on ipywidgets, in notebooks or standalone.
 - [Stencila](https://github.com/stencila/stencila) - Native desktop notebook frontend.
 - [Visual Studio Code](https://code.visualstudio.com/docs/python/jupyter-support) - Native desktop notebook frontend.

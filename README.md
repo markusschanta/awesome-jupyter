@@ -133,6 +133,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 - [pyecharts](https://github.com/pyecharts/pyecharts) - Python interface for the [ECharts](https://github.com/apache/echarts) visualization library.
 - [PyGWalker](https://github.com/Kanaries/pygwalker) - Explore DataFrames in a drag-and-drop interface, similar to Tableau.
 - [pythreejs](https://github.com/jupyter-widgets/pythreejs) - Python / ThreeJS bridge utilizing the Jupyter widget infrastructure.
+- [Spectra](https://github.com/danlil240/Spectra) - Plotting library with a Vulkan renderer, inline figures and a live notebook canvas.
 - [torchvista](https://github.com/sachinhosmani/torchvista) - Interactive tool to visualize the forward pass of PyTorch models as a graph in notebooks.
 - [tqdm](https://github.com/tqdm/tqdm) - Fast, extensible progress bar for loops and iterables.
 - [tributary](https://github.com/1kbgz/tributary) - Python data streams with Jupyter support.

@@ -170,6 +170,7 @@ A curated list of awesome [Jupyter](http://jupyter.org) projects, libraries and 
 ## Workflows/Automation
 
 - [elyra](https://github.com/elyra-ai/elyra) - A visual editor for creating and running notebook (or Python script) pipelines locally or remotely.
+- [FastColabCopy](https://github.com/LunarWerxs/FastColabCopy) - Multi-threaded parallel Google Drive file copy utility for Google Colab.
 - [Guild AI](https://guildai.org/docs/jupyter-notebook-experiments/) - Execute notebooks as experiments to capture and compare results over time.
 - [jupyter-scheduler](https://github.com/jupyter-server/jupyter-scheduler) - Run notebooks as one-off or recurring jobs from JupyterLab.
 - [Papermill](https://github.com/nteract/papermill) ⭐ - Tool for parameterizing, executing, and analyzing Jupyter notebooks.
